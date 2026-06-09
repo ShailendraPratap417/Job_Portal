@@ -1,0 +1,5 @@
+com\example\jobportal\controller\JobController.class
+com\example\jobportal\JobPortalApplication.class
+com\example\jobportal\model\Job.class
+com\example\jobportal\dto\JobRequest.class
+com\example\jobportal\repository\JobRepository.class

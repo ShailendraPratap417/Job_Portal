@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Portal</title>
+    <meta name="description" content="Simple job portal UI powered by Spring Boot backend" />
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <header class="header">
+        <img src="logo.png" alt="Job Portal" class="logo" />
+        <h1>Job Portal</h1>
+    </header>
+    <main class="container">
+        <section class="job-list">
+            <h2>Available Jobs</h2>
+            <ul id="jobs"></ul>
+        </section>
+        <section class="job-form">
+            <h2>Post a New Job</h2>
+            <form id="jobForm">
+                <input type="text" id="title" placeholder="Title" required />
+                <input type="text" id="location" placeholder="Location" required />
+                <!-- New fields for company and salary -->
+                <input type="text" id="company" placeholder="Company" />
+                <input type="number" id="salary" placeholder="Salary (optional)" />
+                <textarea id="description" placeholder="Description" rows="4" required></textarea>
+                <button type="submit">Add Job</button>
+            </form>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
